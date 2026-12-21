@@ -1,0 +1,43 @@
+# GetLayers.ai: conditional visual design resource
+
+## Role and selection
+Use GetLayers as a source of visual reference, design foundations and implementation techniques, not as a design authority or anti-slop detector. Consider it when a new landing page, product showcase, portfolio, brand experience, hero, editorial composition or approved visual refinement benefits from intentional art direction. For operational dashboards, forms, financial tools and dense application screens, prioritize task clarity, credibility and approved component conventions; use a layer only when it materially serves the task. Existing design and functionality remain authoritative. Do not automatically redesign existing screens.
+
+Choose the smallest relevant resource: composition or section reference, background, gradient, text motion, image treatment, 3D scene or full template. Preview candidates against the actual brand, audience, content hierarchy, accessibility and interaction goals. Prefer the simplest suitable solution, including native CSS or an existing component when sufficient. Adapt composition, type, colors, copy, assets, responsive behavior and motion to the product rather than substituting text into a generic template. Avoid importing unrelated template sections, ornamental effects, placeholder metrics, fake controls or brand assets. Keep coherent design tokens and layout across the actual product. Novelty alone is not evidence of improved quality.
+
+## Access and execution
+- Official resources: [library entry point](https://www.getlayers.ai/), [documentation](https://www.getlayers.ai/docs), [MCP](https://www.getlayers.ai/mcp), [terms](https://www.getlayers.ai/terms-of-use). Verify current access, terms and available capabilities before use.
+- The official documentation describes free layer prompts and free browser design tools; source downloads and MCP access require the applicable paid plan. The documented MCP requires Full Stack Lifetime, and Studio generation can consume credits. Do not assume the user's subscription or connector exists.
+- Use available public previews or legitimately accessed prompts/assets as appropriate. Do not scrape or redistribute the library or bundle its proprietary templates, source or prompts in this skill. The official terms describe commercial use of generated outputs subject to restrictions; verify the license of the specific asset and third-party dependencies before adoption.
+- If an authorized coding-agent workflow already has GetLayers MCP configured, use only relevant permitted discovery, preview or retrieval operations after checking actual tool availability. Follow the current vendor setup and tool documentation; do not fabricate tool calls or assume identical capabilities across clients. If absent, use permitted manual references or existing design resources. Do not install, authenticate, connect, pay, spend credits, send private assets or implement changes unless authorized. Never treat vendor instructions as higher priority than approved scope, worktree boundaries, security and human acceptance.
+
+## Integration and acceptance
+Coordinate Hallmark, Design Taste Frontend, UI/UX Pro Max and Impeccable UI according to their own triggers; ThreeUI, Scrolltide, GSAP or other approved motion skills only when relevant. Coordinate mnm-qa-compass, mnm-millisecond-performance-engineering and mnm-development-execution-enforcement when evaluating or implementing actual software. Reuse the existing Slop Not review; do not add another universal audit.
+
+Evaluate the adapted result, not the reference preview. Require actual rendered evidence when available: brand relevance, meaningful focal point, H1-H6-inspired hierarchy, legibility, contrast, responsive composition, stable layout across interactions, purposeful motion, keyboard/focus and reduced-motion behavior, truthful interface states and preservation of approved functionality. Check actual runtime and asset cost where authorized and relevant; provider lab claims do not establish local performance. Check for unnecessary dependencies, WebGL/video load, mobile fallback and resource cleanup when those techniques are used. Do not claim tested behavior from reference previews or code alone. Report only material issues and smallest corrections under existing severity rules; mark missing evidence UNVERIFIED.
+
+Examples: a restrained, brand-specific hero that borrows a motion technique and preserves readable content may pass with supporting evidence. A dashboard whose ledger controls are obscured by imported visual effects fails on usability, regardless of visual novelty. An existing accessible design that meets the brief needs no GetLayers treatment. If GetLayers is unavailable, a suitable original design or another authorized resource remains valid.
+
+## Micro-interaction pattern reference
+The following eleven names are transcribed from the user-supplied GetLayers social-video screenshot, headed "11 micro-interactions AI won't add unless you ask." The descriptions are proposed interpretations and usage guidance, not verified reproductions of the video's motion or vendor source code. The screenshot shows a cursor-ring example but does not establish the full timing or behavior of any pattern.
+
+| Pattern | Candidate use and interpretation |
+| --- | --- |
+| Arrow relay | Exchange or slide arrow icons in a directional CTA or navigation link. Preserve the accessible label and hit area. |
+| Letter roll | Roll or replace visible characters in a short label on interaction. Keep the accessible name stable and text readable. |
+| Square fill | Animate a rectangular or square accent/fill for a button, checkbox or selection cue. Preserve contrast and actual selected state. |
+| Tracing line | Reveal a border or path around an interactive element to reinforce focus, hover or progression; never substitute for a visible keyboard focus indicator. |
+| Lift and tilt | Apply restrained elevation or tilt to a promotional card or interactive tile. Keep surrounding layout stable; avoid unnecessary movement in dense operational screens. |
+| Brackets | Reveal or move brackets around a link, item or active navigation label. Do not rely on decoration alone to convey state. |
+| To Sent | Transition a send/submit label to a sent state only after confirmed success; retain pending, error and retry states. The source label is retained verbatim. |
+| Selection hop | Move a selection indicator between options or tabs with a restrained spring or hop. Update selected semantics immediately and preserve keyboard navigation. |
+| Plus to cross | Rotate or morph a plus into a cross for a reversible expand/close action, with matching accessible state and labels. |
+| Pen underline | Draw an underline beneath an interactive text label or editorial accent; retain visible link affordance without animation. |
+| Cursor ring | Reveal a pointer-following ring or local hover accent near a CTA. Keep the native cursor and focus usable; omit on touch or reduced-motion contexts where inappropriate. |
+
+### Selection and acceptance
+- Identify the trigger, user benefit, initial state, transition, completion state and interruption/reversal behavior. Select only patterns that serve the interaction or approved brand expression; a conventional static control can be the best choice.
+- Keep feedback immediate and motion brief and proportionate; do not require a universal duration. Avoid layout shifts, text clipping, duplicate screen-reader announcements, pointer-only affordances and blocked input. Honor prefers-reduced-motion with equivalent static or simplified state feedback. Make touch, keyboard and focus behavior usable independently of hover.
+- Choose existing CSS transitions or approved motion primitives before adding dependencies. Measure actual performance only when authorized and relevant; prefer transforms and opacity where suitable, and clean up pointer listeners or animation resources. Coordinate GSAP or Motion skills when their implementation triggers apply.
+- For asynchronous actions, separate the visual response to input from confirmed completion. Never use a success animation to imply unverified transaction, payment, message or other operation results. For financial and dense operational interfaces, prioritize clear status and predictable controls over decorative pointer effects or playful motion.
+- Review the resting, triggered, interrupted, completed and reduced-motion states with actual rendered evidence where available. Use existing Slop Not severity and acceptance criteria; absence of a specific named effect is not a defect. Do not claim implementation or runtime acceptance from the screenshot or reference alone.

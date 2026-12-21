@@ -1,0 +1,14 @@
+interface:
+  display_name: "MNM Proof of Build"
+  short_description: Guide rapid, protected client-ready prototypes
+  default_prompt: Guide me from this development job ad to a client-ready interactive
+    prototype.
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,12 @@
+interface:
+  display_name: "MNM Explicit Request Enforcement"
+  short_description: "Prevent assumptions and unauthorized scope expansion"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true

@@ -1,0 +1,12 @@
+interface:
+  display_name: "MNM Development Worktree Discipline"
+  short_description: "Folder-first feature isolation with lean context and safe Git integration"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true

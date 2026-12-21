@@ -1,0 +1,12 @@
+interface:
+  display_name: "MNM Crystal Clear"
+  short_description: Clear, concise documentation for non-technical readers
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

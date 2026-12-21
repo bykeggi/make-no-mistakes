@@ -1,0 +1,13 @@
+interface:
+  display_name: "MNM Lookateme"
+  short_description: "Create content worth discovering, make it technically discoverable, measure the results, and improve based on evidence."
+  default_prompt: "Use $mnm-lookateme for the requested public content or search visibility task."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true

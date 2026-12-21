@@ -1,0 +1,123 @@
+Make No Mistakes (MNM)
+Copyright 2026 Keggi Glenn Cawie
+
+This product includes software and documentation developed by the MNM project
+and, where noted, third parties.
+
+===============================================================================
+MNM-original material
+===============================================================================
+The policies in core/POLICIES.md, the mnm-* skill packages under skills/, and
+the project governance in AGENTS.md are original Make No Mistakes (MNM)
+intellectual property, licensed to you under the Apache License, Version 2.0
+(see the LICENSE file).
+
+===============================================================================
+Third-party and derived components
+===============================================================================
+The following staged material under sources/third-party/ is NOT MNM-original.
+Each retains its own upstream authorship and license, and those terms govern
+your use of that material independently of the MNM Apache-2.0 license.
+
+- threeui-visual-engineering
+    Derived from public ThreeUI documentation and Community README
+    (threeui.com / github.com/MengTo/threeui). Upstream Community code and
+    imagery reported MIT. MNM contains workflow instructions only, not upstream
+    components, runtime, MCP connector or Pro entitlement.
+    STATUS: upstream revision, exact license text/notices and asset provenance
+    NOT yet verified. Redistribution rights PENDING.
+
+- scrolltide-ai-studio
+    User-owned / restricted source with a bundled LICENSE and script. Nine
+    restricted library builds are not bundled. Restricted templates and assets
+    must NOT be redistributed.
+    STATUS: owner, license terms, asset rights and pinned revision PENDING.
+
+- antialgorithm
+    Mixed / external-leaning; bundled LICENSE and Python scripts. Upstream
+    examples are reference material only.
+    STATUS: origin, license, dependency/runtime rights and pinned revision
+    PENDING.
+
+===============================================================================
+Unresolved attribution (must be completed before public release)
+===============================================================================
+- The following are referenced as optional MNM-29 external companions and are
+  NOT bundled here, but must be attributed if ever integrated: Karpathy
+  Guidelines, Hallmark, Design Taste Frontend, UI/UX Pro Max, Impeccable UI,
+  GSAP skills, Superpowers.
+- Lookateme external leads (Corey Haines Marketing Skills, AgriciDaniel Claude
+  SEO, SEOmator, Lighthouse) require exact revisions, licenses and permissions
+  before any use or redistribution.
+- Ownership of skills that also appear in external catalogs (antialgorithm,
+  crystal-clear, execution-compliance-evaluation) is unconfirmed.
+
+Selecting Apache-2.0 for MNM-original content grants no rights over any
+third-party component whose license prohibits redistribution. Full provenance,
+pinned revisions and compatibility evidence remain pending under MNM-29.
+
+===============================================================================
+Provenance verification — 2026-12-21 (bundled LICENSE + live upstream checks)
+===============================================================================
+Findings below update the draft statuses above. None of these three is packaged
+into skills/mnm-*; they remain staged under sources/third-party/ only.
+
+threeui-visual-engineering — VERIFIED upstream, MIT
+  Upstream: github.com/MengTo/threeui (threeui.com), by Design+Code / Meng To.
+  License: MIT for application code, Community component code and ThreeUI-authored
+    Community imagery. Bundled open fonts: SIL Open Font License 1.1. Bundled
+    Three.js runtime: MIT. Upstream also ships ASSET-LICENSES.md, FONT-LICENSES.md
+    and THIRD_PARTY_NOTICES.md.
+  MNM staged copy: instructions only (no LICENSE file and no upstream source
+    present) — consistent with the "workflow instructions, not components" claim.
+  Still pending: pin the exact upstream commit/tag; confirm no Pro/Beta components
+    or restricted assets were copied.
+
+scrolltide-ai-studio — VERIFIED third-party commercial product; RESTRICTED
+  Upstream: scrolltide.co — a commercial library of scroll-driven website
+    prompts/templates, "© 2026 Scrolltide. All rights reserved" (author handle
+    himanshubuilds). NOT owned by the MNM author.
+  Bundled LICENSE (dual): (1) skill instructions/patterns/scripts = MIT © 2026
+    Scrolltide; (2) library builds (library/*.md except library/INDEX.md) and the
+    assets they download = proprietary, personal/client use only, explicitly NOT
+    redistributable as templates/packs and NOT usable as marketing assets
+    (https://www.scrolltide.co/terms).
+  MNM staged copy: the nine restricted library builds are not bundled (per delta).
+  ACTION REQUIRED (owner decision): do NOT relicense this skill under MNM's
+    Apache-2.0 — retain MIT © Scrolltide attribution and keep the proprietary
+    library excluded. Including a third-party commercial product's skill in an
+    open-source MNM release must be explicitly approved by the owner.
+
+antialgorithm — VERIFIED third-party skill by mankidev, MIT; pin/deps pending
+  Bundled LICENSE: MIT © 2026 mankidev.
+  Upstream: third-party agent skill by "mankidev", referenced in skill directories
+    (e.g. skillsdirectory.com/skills/mankidev-antialgorithm; hellobuilder.ai).
+  MNM staged copy includes five Python scripts plus pyproject.toml — dependencies
+    and runtime rights NOT yet reviewed.
+  Still pending: confirm the exact upstream repository URL and pinned revision;
+    review script dependencies; then decide whether to include at all.
+
+Summary: threeui = MIT (safe to attribute); antialgorithm = MIT © mankidev (attribute,
+pin, review scripts); scrolltide-ai-studio = third-party commercial with a
+non-redistributable library (relicense/exclusion decision required).
+
+## Status change — 2026-12-21
+scrolltide-ai-studio is **no longer bundled** under sources/third-party/. It is now
+referenced as an **optional external suggestion only** (see
+sources/third-party/scrolltide-ai-studio.SUGGESTION.md). MNM copies neither its
+MIT skill content nor its proprietary library; the non-redistributable restriction is
+honored by not shipping it at all. This supersedes the earlier "staged" descriptions
+above for scrolltide.
+
+## Third-party clearance update — 2026-12-21
+threeui-visual-engineering
+  PIN: github.com/MengTo/threeui @ main commit 68802d5428071ada5c20db8094b1649e6bb770ed (2026-09-01).
+  License: MIT (application + Community component code + ThreeUI-authored Community imagery); bundled fonts SIL OFL 1.1; Three.js runtime MIT.
+  Verified: staged copy holds ONLY MNM-authored SKILL.md + MNM icon.svg + openai.yaml — no upstream components, runtime, MCP connector, Pro entitlement or assets copied.
+  Recheck at use time; if ThreeUI imagery is ever added, carry ASSET-LICENSES.md / FONT-LICENSES.md / THIRD_PARTY_NOTICES.md.
+
+antialgorithm
+  UPSTREAM: github.com/mankidev/antialgorithm — confirmed live (MIT © mankidev; 2.1k stars, 94 commits).
+  Dependencies (scripts + upstream README): Python 3, numpy, Pillow; check.py shells out to rsvg-convert (or optional cairosvg + cairo system lib) and fc-list (fontconfig); seed.py/moves.py write a local history file at ~/.local/state/antialgorithm/history.jsonl. No network calls, no eval/exec, no installer.
+  Risk: executes local image-rendering subprocesses and writes user state; needs those deps/binaries to run. Treat as untrusted third-party code (MNM-29); run only with authorization.
+  Status: MIT — redistributable with attribution; pin the exact commit before any install; MNM currently stages only (not packaged).

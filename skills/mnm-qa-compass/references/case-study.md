@@ -1,0 +1,16 @@
+# Controlled portfolio case study: Beautiful UI. Disappointing UX.
+
+Optional reusable demonstration pattern, not a requirement for real client QA. Example: OpsDesk, a standalone business operations dashboard. Goal: demonstrate that polished visual design does not establish application quality, and show human-led AI-guided investigation from first observation to report. No fixes or before/after claims in this case study.
+
+## Separate authorized build phase
+Use Hallmark, Design Taste Frontend, UI/UX Pro Max, Impeccable UI and mnm-slop-not for a credible, responsive, accessible enterprise SaaS interface. Proposed visual direction: navy/slate/emerald, Geist or Inter, consistent Lucide icons, light/dark themes, purposeful subtle motion, working controls and realistic synthetic data. Avoid generic cards, decorative clutter and placeholder controls. Proposed stack: Next.js, React, Tailwind, Supabase/PostgreSQL, Recharts; adapt to the actual project, avoid unnecessary dependencies. Isolate repository, services, accounts and data. No real financial operations or intentional security defects.
+
+Modules: authentication/session, dashboard analytics, customers (search/filter/pagination/edit), transactions (history/filter/sort/details), inventory (search/update), reports (date range/aggregation/CSV), navigation. Build only with explicit separate authorization.
+
+Seed realistic technical inefficiencies, not arbitrary sleeps or broken visuals. Proposed 8-10 independently diagnosable issues across loading, auth, navigation, redundant network requests, inefficient database access, rendering, search, form feedback, resource management, caching, mobile and reports. Preserve functional usability and security. Build agent chooses exact locations and maintains a separate hidden manifest inaccessible to the QA tester and diagnostic agent until independent findings are finalized. Do not reveal causes in handoff. Verify actual isolation before testing; disclose if blind conditions cannot be established.
+
+## Investigation and recording
+Record the real workflow: polished UI introduction; initial user observation; ChatGPT-guided checks; DevTools; normal/incognito/cross-browser/cross-device and relevant environmental controls; live documentation; read-only coding-agent handoff; review source findings; human validation; final client report; UI versus UX conclusion. Keep original evidence and use actual screenshots in portfolio assets. No staged findings or invented metrics. After finalizing independent findings, optionally reveal manifest and compare detected, missed, false-positive and additional findings without rewriting initial results. Report limitations and disclose controlled seeded defects and synthetic data.
+
+## Deliverables and acceptance
+Investigation register, technical report, final nontechnical QA assessment with legend, sanitized evidence, optional edited video/thumbnail and portfolio description based on verified results. Example portfolio title: Web Application Performance Testing & AI-Assisted Manual QA. Case study headline: Beautiful UI. Disappointing UX. Public presentation may use mnm-lookateme and mnm-positive-framing without exposing private evidence. No remediation, redesign, post-fix testing or performance improvement claims. Application build and QA investigation are distinct authorization stages.

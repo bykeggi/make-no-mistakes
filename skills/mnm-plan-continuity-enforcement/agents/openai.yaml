@@ -1,0 +1,12 @@
+interface:
+  display_name: "MNM Plan Continuity Enforcement"
+  short_description: "Keep approved plans, worktree boundaries, and accepted implementations binding"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true

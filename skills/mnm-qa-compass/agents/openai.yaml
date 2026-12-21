@@ -1,0 +1,14 @@
+interface:
+  display_name: "MNM QA Compass"
+  short_description: Human-led QA investigation and business-friendly defect reporting
+  default_prompt: Guide my manual QA investigation from initial observations to a
+    verified, nontechnical report.
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

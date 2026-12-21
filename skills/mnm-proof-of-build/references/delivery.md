@@ -1,0 +1,15 @@
+# Protected demo delivery
+
+## Select the delivery mode
+- Static HTML/CSS/JS: consider Netlify Drop (https://app.netlify.com/drop) first, Cloudflare Pages (https://pages.cloudflare.com/) second. Upload a dedicated clean output folder with index.html and required assets only.
+- React/Next.js: consider static export when appropriate; Vercel (https://vercel.com/) only if current plan terms permit the freelance/commercial use. Do not assume Hobby eligibility. GitHub Pages is optional when its current terms and visibility fit the use.
+- Backend-dependent demo: prefer safe simulation; if real local execution is essential, consider an authorized temporary tunnel (Cloudflare Tunnel, ngrok or equivalent). Keep the machine and process running, isolate the service, restrict access and shut down afterward. Never expose the whole machine or dev/admin endpoints.
+- Higher confidentiality: consider authenticated hosting, a controlled remote-browser session or a recorded demonstration instead. Verify cost and practical availability. Do not promise copy prevention.
+
+Check official current pricing, quotas, inactivity/expiry rules, acceptable use, commercial eligibility, access restrictions, build/runtime compatibility and private-repo support. Prefer zero cost; if no eligible free option exists, disclose and ask before spending. Public HTTPS is not access control. Noindex is not confidentiality. A private source repo does not hide browser-delivered files. Minification and omitting source maps reduce casual exposure only. Never place secrets or proprietary server logic in frontend bundles.
+
+## Pre-exposure gate
+Confirm user rights to share, fictional data, no client confidential material, no credentials, no internal specs, no logs/local state, no source maps or unnecessary source files, no live payment or email actions, and no privileged endpoints. Use access restrictions where appropriate; if unavailable and sensitivity requires them, stop. Apply noindex headers or meta directives for client-specific demos where supported; do not block crawlers from reading the noindex directive if relying on it. Keep private Git checkpoints with real dates and signed commits; verify signature when available. Do not claim ownership of third-party material. Preserve source history and license obligations. Obtain explicit deployment approval. Do not deploy an unreviewed project directory.
+
+## After deployment
+Guide user to verify HTTPS URL, core workflow, assets, reload/navigation, mobile rendering and access from a separate browser session. Distinguish local acceptance from hosted acceptance. Do not claim uptime or availability without evidence. Record host, URL, deployment date, commit, access mode, simulated features and retirement target. Suggest 14-30 days of availability; adjust to actual job timing and hosting constraints. Share only authorized URLs; never publish passwords or secrets in a proposal. Retire client-specific demos when no longer needed; preserve private source and authorship records. Do not automatically publish a portfolio repository or submit an application.
