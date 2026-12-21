@@ -19,7 +19,7 @@
 
 ## Policy Preservation
 
-- Existing MNM-01 through MNM-30 policies and ten documented refinements form the established foundation.
+- Existing MNM-01 through MNM-31 policies and 28 documented refinements form the established foundation.
 - Preserve proven requirements during reconciliation. Additive improvements must never silently replace or weaken existing policies.
 - Do not invent missing policy content. Preserve the source reconciliation register and complete canonical consolidation only with authorization.
 - MNM-29, External Skill Integration and Compatibility Enforcement, approves optional upstream extensions. Use external references by default. Installation requires explicit approval of a reviewed revision. Use attributed adaptations only when a meaningful compatibility or capability gap warrants one.

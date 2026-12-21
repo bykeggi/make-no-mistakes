@@ -35,3 +35,6 @@ yarn-error.log*
 .env
 .env.*
 *.local
+
+# Internal release planning (kept out of the public repo history)
+RELEASE_PLAN.md
