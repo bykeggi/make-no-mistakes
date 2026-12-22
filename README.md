@@ -75,7 +75,12 @@ git clone https://github.com/bykeggi/make-no-mistakes.git
 cp -r make-no-mistakes/skills/mnm-* <your-agent-skills-dir>/
 ```
 
-**One-command plugin install** (ChatGPT + Codex plugin directory, and Claude Code `/plugin marketplace add`) is **planned** — it needs a plugin/marketplace manifest (see Remaining work). Until then use the methods above.
+**One-command plugin install** — plugin and marketplace manifests are now included (`.claude-plugin/`, `.codex-plugin/`, `.agents/plugins/`); the repo root is the plugin, so the canonical `skills/` install in place. Claude Code:
+```
+/plugin marketplace add bykeggi/make-no-mistakes
+/plugin install make-no-mistakes@make-no-mistakes
+```
+Codex: add the repo as a skills marketplace in `~/.codex/config.toml` (`[marketplaces.mnm] source = "https://github.com/bykeggi/make-no-mistakes.git"`), then install `make-no-mistakes`. The Claude manifest passes `claude plugin validate --strict`; the Codex path is schema-conformant but not yet smoke-tested (see Remaining work).
 
 ## License
 
@@ -85,4 +90,4 @@ Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) 
 
 1. Confirm catalog ownership for skills that also appear in external catalogs (antialgorithm, crystal-clear, execution-compliance-evaluation). NOTICE third-party clearance was finalized 2026-12-22.
 2. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
-3. Package MNM as a plugin / add a marketplace manifest for one-command install across ChatGPT, Codex and Claude Code.
+3. Smoke-test one-command plugin install end-to-end (Claude `marketplace add`/`install`; Codex marketplace). Manifests are added and the Claude one passes `claude plugin validate --strict`; live install + Codex verification remain → v0.2.0.
