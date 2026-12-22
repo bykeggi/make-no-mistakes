@@ -363,6 +363,9 @@ Five additional skills were folded from the Development-QA delta and packaged un
 
 Status: registered as candidates. Canonical policy IDs, package parity, runtime validation and (for mnm-proof-of-build) the project-independence review remain pending. This registration grants no release or redistribution clearance.
 
+## Repository design (owner decision — 2026-12-21)
+Resolves the earlier F §05 vs OS §11–14 divergence. The canonical repository is **make-no-mistakes**. Layout: a single portable core — `core/POLICIES.md` plus flat `skills/mnm-<id>/` packages (each `SKILL.md` + `agents/` + `assets/` + `references/`) — with root `README.md`, `AGENTS.md`, `LICENSE`, `NOTICE`, `CONTRIBUTING.md` and `CHANGELOG.md`. Platform specifics stay inside each skill's `agents/openai.yaml`; no separate `adapters/` tree is created until a second runtime requires one. Domain-folder grouping (OS §12: `development/`, `performance/`, `infrastructure/`, `orchestration/`) is deferred to v1.0 and adopted only if the catalog grows enough to warrant it. Private provenance (`sources/`, original `.docx`, registers, third-party staging) stays out of the public package.
+
 ## Source index
 
 Paths are relative to the workspace root. [Reconciliation register](../sources/RECONCILIATION_REGISTER.md) records source locations, evidence gaps, approved wording and pending package parity. Use the cited original skill sections and references for applicable detailed procedures, examples and exceptions, subject to the authority and owner decisions in this policy. Examples, platform settings, external links and candidate extensions confer no execution or redistribution authority.
