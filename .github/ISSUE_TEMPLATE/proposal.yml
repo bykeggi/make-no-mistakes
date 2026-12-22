@@ -1,0 +1,46 @@
+name: Skill or policy proposal
+description: Propose a new skill, or a change/addition to a policy
+title: "[proposal]: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open this **before** writing a PR. MNM changes must be additive and platform-agnostic.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [new skill, policy addition, policy refinement, other]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / gap this addresses
+      placeholder: What is not covered today, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed skill / policy
+      placeholder: Concise description of the behavior you propose.
+    validations:
+      required: true
+  - type: textarea
+    id: relation
+    attributes:
+      label: Relation to existing policies (MNM-01–31)
+      placeholder: Which policies it supports/extends; does it weaken any?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: Platform-agnostic (no project-specific names/paths)
+          required: true
+        - label: Additive — does not weaken existing requirements or gates
+          required: true
