@@ -2,10 +2,10 @@
 
 A platform-agnostic framework of agent skills for precise, safe, and efficient AI-assisted software engineering.
 
-> **Status: development preview — not yet released.**
+> **Status: v0.1.0 released** · `core/POLICIES.md` **owner-approved as canonical** (MNM-01–31, 28 refinements).
 > - **License: Apache-2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
-> - **Third-party component provenance and redistribution clearance: pending.**
-> - Packaged skills are **not runtime-validated**; package↔source parity is ongoing.
+> - **Runtime validation (first pass):** 15/15 skills PASS on Codex CLI (read-only); 1/15 confirmed on ChatGPT (free, manual). Multi-runtime + write-path validation ongoing → v0.2.0.
+> - **Third-party:** referenced, not bundled; threeui/antialgorithm pinned; `NOTICE` still a draft pending final clearance.
 > Do not treat any implementation here as verified acceptance.
 
 **Build precisely. Verify proportionately. Preserve what works. Learn continuously.**
@@ -27,8 +27,8 @@ Optimize in this order: **Simplest → Safest → Fastest**. Safety is a binding
 AGENTS.md                 Governance and scope for agents working on MNM
 core/POLICIES.md          Canonical policy foundation (MNM-01–31 + 28 refinements)
 skills/mnm-*/             Packaged skills (SKILL.md + agents/ + assets/ + references/)
-sources/                  Original .docx policy sources, staged source skills,
-                          sources/third-party/ staging, INVENTORY.md, RECONCILIATION_REGISTER.md
+.github/                  CI workflow + issue/PR templates
+README.md · LICENSE · NOTICE · CONTRIBUTING.md · CHANGELOG.md
 ```
 
 ## Skills (15 packaged)
@@ -51,20 +51,19 @@ sources/                  Original .docx policy sources, staged source skills,
 | `mnm-slop-not` * | Detect and prevent low-quality or misleading AI-assisted output |
 | `mnm-proof-of-build` * | Human-led freelance prototyping and delivery guidance |
 
-\* Newly folded from the Development-QA delta; package parity, ownership and runtime validation pending.
+\* Newly folded from the Development-QA delta; runtime-validated on Codex (read-only); package parity and ownership confirmation pending.
 
 ## Using MNM
 
-MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. Installation and runtime behavior are **not yet validated**.
+MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. First-pass runtime validation is complete (15/15 on Codex, read-only); broader multi-runtime and write-path validation is ongoing.
 
 ## License
 
-Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). MNM-authored policies and skills are original MNM intellectual property. Third-party-derived material (under `sources/third-party/`) retains its own upstream licenses and attribution, recorded in [`NOTICE`](NOTICE) and governed by their respective terms. Applying Apache-2.0 to MNM-original content grants no redistribution rights over any third-party component whose license forbids it; those remain pending provenance clearance.
+Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). MNM-authored policies and skills are original MNM intellectual property. Third-party-derived material is **referenced, not bundled** (see [`NOTICE`](NOTICE)); it retains its own upstream licenses and attribution, governed by their respective terms. Applying Apache-2.0 to MNM-original content grants no redistribution rights over any third-party component whose license forbids it.
 
-## Open items before release
+## Remaining work (post-v0.1.0)
 
-1. ~~Owner license decision~~ — **decided: Apache-2.0**. Remaining: complete `NOTICE` attribution and resolve third-party redistribution rights (item 2).
-2. Third-party provenance, pinned revisions, licenses and compatibility evidence (`sources/third-party/`).
-3. Ownership confirmation for skills that also appear in external catalogs.
-4. Package↔source parity and runtime validation.
-5. Canonical-consolidation approval and final repository design.
+1. Complete `NOTICE` attribution and finalize third-party clearance (threeui/antialgorithm pinned; NOTICE still a draft).
+2. Ownership confirmation for skills that also appear in external catalogs (crystal-clear, execution-compliance-evaluation, antialgorithm).
+3. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
+4. Flip the repository Public when ready.
