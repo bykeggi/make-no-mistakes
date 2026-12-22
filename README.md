@@ -5,7 +5,7 @@ A platform-agnostic framework of agent skills for precise, safe, and efficient A
 > **Status: v0.1.0 released** · `core/POLICIES.md` **owner-approved as canonical** (MNM-01–31, 28 refinements).
 > - **License: Apache-2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
 > - **Runtime validation:** 15/15 skills PASS on Codex CLI (read-only); 4/15 single-skill on ChatGPT (free, manual) + an 8/8 consolidated 8-skill integration test. Write-path + API/Atlas validation ongoing → v0.2.0.
-> - **Third-party:** referenced, not bundled; threeui/antialgorithm pinned; `NOTICE` still a draft pending final clearance.
+> - **Third-party:** referenced, not bundled; threeui/antialgorithm pinned; `NOTICE` finalized (third-party clearance resolved 2026-12-22).
 > Do not treat any implementation here as verified acceptance.
 
 **Build precisely. Verify proportionately. Preserve what works. Learn continuously.**
@@ -57,13 +57,32 @@ README.md · LICENSE · NOTICE · CONTRIBUTING.md · CHANGELOG.md
 
 MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. Runtime validation is underway: 15/15 on Codex (read-only), 4/15 single-skill on ChatGPT, plus an 8/8 consolidated integration test; write-path and additional-runtime coverage is ongoing.
 
+## Install
+
+MNM skills follow the open [Agent Skills](https://agentskills.io) standard (`SKILL.md` + `references/` + `agents/openai.yaml`), so they work unchanged across runtimes. Pick yours:
+
+**Codex CLI** — install one skill by its GitHub directory URL (run inside Codex):
+```
+$skill-installer install https://github.com/bykeggi/make-no-mistakes/tree/main/skills/mnm-development-execution-enforcement
+```
+Or place skill folders where Codex scans for skills — user scope `~/.agents/skills/`, project scope `<repo>/.agents/skills/` — then restart Codex. Invoke explicitly with `$mnm-<name>` (or `/skills`); implicit selection matches on the skill `name`, so mention the skill for guaranteed loading.
+
+**opencode** — copy the skill folders into `~/.config/opencode/skills/` (or your project's skills dir).
+
+**Any agent / manual** — clone and copy the skills you want:
+```
+git clone https://github.com/bykeggi/make-no-mistakes.git
+cp -r make-no-mistakes/skills/mnm-* <your-agent-skills-dir>/
+```
+
+**One-command plugin install** (ChatGPT + Codex plugin directory, and Claude Code `/plugin marketplace add`) is **planned** — it needs a plugin/marketplace manifest (see Remaining work). Until then use the methods above.
+
 ## License
 
 Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). MNM-authored policies and skills are original MNM intellectual property. Third-party-derived material is **referenced, not bundled** (see [`NOTICE`](NOTICE)); it retains its own upstream licenses and attribution, governed by their respective terms. Applying Apache-2.0 to MNM-original content grants no redistribution rights over any third-party component whose license forbids it.
 
 ## Remaining work (post-v0.1.0)
 
-1. Complete `NOTICE` attribution and finalize third-party clearance (threeui/antialgorithm pinned; NOTICE still a draft).
-2. Ownership confirmation for skills that also appear in external catalogs (crystal-clear, execution-compliance-evaluation, antialgorithm).
-3. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
-4. Flip the repository Public when ready.
+1. Confirm catalog ownership for skills that also appear in external catalogs (antialgorithm, crystal-clear, execution-compliance-evaluation). NOTICE third-party clearance was finalized 2026-12-22.
+2. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
+3. Package MNM as a plugin / add a marketplace manifest for one-command install across ChatGPT, Codex and Claude Code.
