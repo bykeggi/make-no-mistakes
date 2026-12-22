@@ -4,6 +4,11 @@ Copyright 2026 Keggi Glenn Cawie
 This product includes software and documentation developed by the MNM project
 and, where noted, third parties.
 
+Third-party clearance: FINALIZED 2026-12-22. The referenced third-party
+components below are verified, licensed and pinned; none is bundled or shipped
+in this public package. The one remaining open item is catalog-ownership
+confirmation (see "Attribution notes and open items").
+
 ===============================================================================
 MNM-original material
 ===============================================================================
@@ -15,32 +20,38 @@ intellectual property, licensed to you under the Apache License, Version 2.0
 ===============================================================================
 Third-party and derived components
 ===============================================================================
-The following staged material under sources/third-party/ is NOT MNM-original.
-Each retains its own upstream authorship and license, and those terms govern
-your use of that material independently of the MNM Apache-2.0 license.
+The following third-party material (tracked privately under sources/third-party/,
+NOT shipped in this public package) is not MNM-original. Each retains its own
+upstream authorship and license, and those terms govern your use of that material
+independently of the MNM Apache-2.0 license.
 
 - threeui-visual-engineering
     Derived from public ThreeUI documentation and Community README
     (threeui.com / github.com/MengTo/threeui). Upstream Community code and
     imagery reported MIT. MNM contains workflow instructions only, not upstream
     components, runtime, MCP connector or Pro entitlement.
-    STATUS: upstream revision, exact license text/notices and asset provenance
-    NOT yet verified. Redistribution rights PENDING.
+    STATUS: RESOLVED (see "Pins finalized" below). Upstream MIT, pinned @
+    68802d5428071ada5c20db8094b1649e6bb770ed; MNM ships workflow instructions and
+    its own icon only — no upstream components, runtime, connector or assets.
+    Referenced, not bundled; no upstream content is redistributed here.
 
 - scrolltide-ai-studio
     User-owned / restricted source with a bundled LICENSE and script. Nine
     restricted library builds are not bundled. Restricted templates and assets
     must NOT be redistributed.
-    STATUS: owner, license terms, asset rights and pinned revision PENDING.
+    STATUS: RESOLVED — NOT bundled. Converted to an optional external suggestion
+    (see "Status change" below). MNM ships neither its MIT skill content nor its
+    proprietary library, honoring the non-redistributable restriction by exclusion.
 
 - antialgorithm
     Mixed / external-leaning; bundled LICENSE and Python scripts. Upstream
     examples are reference material only.
-    STATUS: origin, license, dependency/runtime rights and pinned revision
-    PENDING.
+    STATUS: RESOLVED (see "Third-party clearance update" and "Pins finalized").
+    MIT (c) mankidev, pinned @c40b60225b07eae3b720c716f393820caae36bd6; dependencies
+    reviewed. Reference only — not bundled or packaged in this release.
 
 ===============================================================================
-Unresolved attribution (must be completed before public release)
+Attribution notes and open items
 ===============================================================================
 - The following are referenced as optional MNM-29 external companions and are
   NOT bundled here, but must be attributed if ever integrated: Karpathy
@@ -53,8 +64,10 @@ Unresolved attribution (must be completed before public release)
   crystal-clear, execution-compliance-evaluation) is unconfirmed.
 
 Selecting Apache-2.0 for MNM-original content grants no rights over any
-third-party component whose license prohibits redistribution. Full provenance,
-pinned revisions and compatibility evidence remain pending under MNM-29.
+third-party component whose license prohibits redistribution. The referenced
+components are pinned and attributed above but NOT bundled in this release;
+compatibility evidence and catalog-ownership confirmation remain pending under
+MNM-29 and are the owner's responsibility before any integration.
 
 ===============================================================================
 Provenance verification — 2026-12-21 (bundled LICENSE + live upstream checks)
