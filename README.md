@@ -80,7 +80,7 @@ cp -r make-no-mistakes/skills/mnm-* <your-agent-skills-dir>/
 /plugin marketplace add bykeggi/make-no-mistakes
 /plugin install make-no-mistakes@make-no-mistakes
 ```
-Codex: add the repo as a skills marketplace in `~/.codex/config.toml` (`[marketplaces.mnm] source = "https://github.com/bykeggi/make-no-mistakes.git"`), then install `make-no-mistakes`. The Claude manifest passes `claude plugin validate --strict`; the Codex path is schema-conformant but not yet smoke-tested (see Remaining work).
+Codex: add the repo as a skills marketplace in `~/.codex/config.toml` (`[marketplaces.mnm] source = "https://github.com/bykeggi/make-no-mistakes.git"`), then install `make-no-mistakes`. Both paths are validated end-to-end: Claude loads all 15 skills (`claude plugin details` → Skills (15)) and Codex resolves and installs the plugin (`codex plugin add` → installed, enabled 0.1.0).
 
 ## License
 
@@ -90,4 +90,3 @@ Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) 
 
 1. Confirm catalog ownership for skills that also appear in external catalogs (antialgorithm, crystal-clear, execution-compliance-evaluation). NOTICE third-party clearance was finalized 2026-12-22.
 2. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
-3. Smoke-test one-command plugin install end-to-end (Claude `marketplace add`/`install`; Codex marketplace). Manifests are added and the Claude one passes `claude plugin validate --strict`; live install + Codex verification remain → v0.2.0.
