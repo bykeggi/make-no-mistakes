@@ -4,7 +4,7 @@ A platform-agnostic framework of agent skills for precise, safe, and efficient A
 
 > **Status: v0.1.0 released** · `core/POLICIES.md` **owner-approved as canonical** (MNM-01–31, 28 refinements).
 > - **License: Apache-2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
-> - **Runtime validation (first pass):** 15/15 skills PASS on Codex CLI (read-only); 1/15 confirmed on ChatGPT (free, manual). Multi-runtime + write-path validation ongoing → v0.2.0.
+> - **Runtime validation:** 15/15 skills PASS on Codex CLI (read-only); 4/15 single-skill on ChatGPT (free, manual) + an 8/8 consolidated 8-skill integration test. Write-path + API/Atlas validation ongoing → v0.2.0.
 > - **Third-party:** referenced, not bundled; threeui/antialgorithm pinned; `NOTICE` still a draft pending final clearance.
 > Do not treat any implementation here as verified acceptance.
 
@@ -55,7 +55,7 @@ README.md · LICENSE · NOTICE · CONTRIBUTING.md · CHANGELOG.md
 
 ## Using MNM
 
-MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. First-pass runtime validation is complete (15/15 on Codex, read-only); broader multi-runtime and write-path validation is ongoing.
+MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. Runtime validation is underway: 15/15 on Codex (read-only), 4/15 single-skill on ChatGPT, plus an 8/8 consolidated integration test; write-path and additional-runtime coverage is ongoing.
 
 ## License
 
