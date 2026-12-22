@@ -1,0 +1,20 @@
+{
+  "name": "make-no-mistakes",
+  "interface": {
+    "displayName": "Make No Mistakes"
+  },
+  "plugins": [
+    {
+      "name": "make-no-mistakes",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

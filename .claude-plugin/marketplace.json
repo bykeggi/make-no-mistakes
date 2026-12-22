@@ -1,0 +1,15 @@
+{
+  "name": "make-no-mistakes",
+  "description": "Make No Mistakes (MNM) agent-skill framework — precise, safe, efficient AI-assisted software engineering.",
+  "owner": {
+    "name": "Keggi Glenn Cawie",
+    "url": "https://github.com/bykeggi"
+  },
+  "plugins": [
+    {
+      "name": "make-no-mistakes",
+      "source": "./",
+      "description": "15 MNM skills for precise, safe, efficient AI-assisted software engineering."
+    }
+  ]
+}

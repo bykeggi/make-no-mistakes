@@ -1,0 +1,24 @@
+{
+  "name": "make-no-mistakes",
+  "description": "Make No Mistakes (MNM) — a platform-agnostic framework of 15 agent skills for precise, safe, efficient AI-assisted software engineering: required-skills-preflight, explicit-request-enforcement, plan-continuity-enforcement, lean-execution, development-execution-enforcement, development-worktree-discipline, break-me-not, millisecond-performance-engineering, lookateme, positive-framing, crystal-clear, execution-compliance-evaluation, qa-compass, slop-not, proof-of-build.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Keggi Glenn Cawie",
+    "url": "https://github.com/bykeggi"
+  },
+  "homepage": "https://github.com/bykeggi/make-no-mistakes",
+  "repository": "https://github.com/bykeggi/make-no-mistakes",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "prompt-engineering",
+    "software-engineering",
+    "safety",
+    "qa",
+    "governance",
+    "performance",
+    "security"
+  ]
+}

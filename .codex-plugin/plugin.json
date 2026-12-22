@@ -1,0 +1,38 @@
+{
+  "name": "make-no-mistakes",
+  "version": "0.1.0",
+  "description": "Make No Mistakes (MNM) — a platform-agnostic framework of 15 agent skills for precise, safe, efficient AI-assisted software engineering. Enforces explicit scope, evidence-first diagnosis, fix-only implementation, human acceptance, adversarial challenge before acceptance, and honest status.",
+  "author": {
+    "name": "Keggi Glenn Cawie",
+    "url": "https://github.com/bykeggi"
+  },
+  "homepage": "https://github.com/bykeggi/make-no-mistakes",
+  "repository": "https://github.com/bykeggi/make-no-mistakes",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "codex",
+    "prompt-engineering",
+    "software-engineering",
+    "safety",
+    "qa",
+    "governance",
+    "performance",
+    "security"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Make No Mistakes",
+    "shortDescription": "15 skills for precise, safe AI-assisted engineering",
+    "longDescription": "MNM is an independent, platform-agnostic framework of agent skills that keep AI-assisted software engineering precise, safe and efficient: preflight skill discovery, explicit-request and plan-continuity enforcement, lean execution, development-execution enforcement with a fix-only DEV1 handoff, worktree discipline, mandatory post-implementation adversarial challenge (Break Me Not), evidence-led performance, discoverability, positive framing, QA and anti-slop quality lenses.",
+    "developerName": "Keggi Glenn Cawie",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/bykeggi/make-no-mistakes",
+    "defaultPrompt": [
+      "Run required-skills-preflight before you touch this codebase",
+      "Give me a fix-only DEV1 handoff for the confirmed crash",
+      "Apply Break Me Not before I accept this change"
+    ]
+  }
+}
