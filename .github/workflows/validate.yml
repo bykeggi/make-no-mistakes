@@ -1,0 +1,73 @@
+name: Validate skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate skill structure and references
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+
+          root = "skills"
+          errors = []
+          skills = [d for d in os.listdir(root) if os.path.isdir(os.path.join(root, d))]
+          skillset = set(skills)
+
+          for s in sorted(skills):
+              base = os.path.join(root, s)
+              sk = os.path.join(base, "SKILL.md")
+              if not os.path.isfile(sk):
+                  errors.append(f"{s}: missing SKILL.md"); continue
+              text = open(sk, encoding="utf-8").read()
+              m = re.search(r'(?m)^name:\s*(.+?)\s*$', text)
+              if not m:
+                  errors.append(f"{s}: no name field")
+              elif m.group(1) != s:
+                  errors.append(f"{s}: name '{m.group(1)}' != folder '{s}'")
+              if not re.search(r'(?m)^description:\s*\S', text):
+                  errors.append(f"{s}: missing description")
+
+              y = os.path.join(base, "agents", "openai.yaml")
+              if not os.path.isfile(y):
+                  errors.append(f"{s}: missing agents/openai.yaml")
+              else:
+                  yc = open(y, encoding="utf-8").read()
+                  if not re.search(r'display_name:\s*"?MNM ', yc):
+                      errors.append(f"{s}: display_name not 'MNM ...'")
+                  if "./assets/icon.svg" not in yc:
+                      errors.append(f"{s}: icon path not ./assets/icon.svg")
+
+              if not os.path.isfile(os.path.join(base, "assets", "icon.svg")):
+                  errors.append(f"{s}: missing assets/icon.svg")
+
+              for mm in re.finditer(r'\]\((references/[^)]+\.md)\)', text):
+                  if not os.path.isfile(os.path.join(base, mm.group(1))):
+                      errors.append(f"{s}: broken reference link {mm.group(1)}")
+
+          # Cross-reference integrity: every lowercase mnm-<id> must be a shipped skill.
+          refs = set()
+          for dirpath, _, files in os.walk("."):
+              for f in files:
+                  if f.endswith(".md"):
+                      body = open(os.path.join(dirpath, f), encoding="utf-8").read()
+                      for mm in re.finditer(r'mnm-[a-z0-9]+(?:-[a-z0-9]+)*', body):
+                          refs.add(mm.group(0))
+          for d in sorted(r for r in refs if r not in skillset):
+              errors.append(f"dangling skill reference: {d}")
+
+          if errors:
+              print("VALIDATION FAILED:")
+              for e in errors:
+                  print("  -", e)
+              sys.exit(1)
+          print(f"OK: {len(skills)} skills structurally valid; {len(refs)} skill references resolve.")
+          PY
