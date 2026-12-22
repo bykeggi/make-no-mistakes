@@ -4,7 +4,7 @@ All notable changes to **Make No Mistakes (MNM)** are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: [Semantic Versioning](https://semver.org/).
 
 ## [0.1.0] - 2026-12-21
-Initial public release.
+Initial release (v0.1.0).
 
 ### Added
 - **15 agent skills** under `skills/mnm-*`: required-skills-preflight, explicit-request-enforcement, plan-continuity-enforcement, lean-execution, development-execution-enforcement, development-worktree-discipline, break-me-not, millisecond-performance-engineering, lookateme, positive-framing, crystal-clear, execution-compliance-evaluation, qa-compass, slop-not, proof-of-build.
