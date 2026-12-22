@@ -368,7 +368,7 @@ Resolves the earlier F §05 vs OS §11–14 divergence. The canonical repository
 
 ## Source index
 
-Paths are relative to the workspace root. [Reconciliation register](../sources/RECONCILIATION_REGISTER.md) records source locations, evidence gaps, approved wording and pending package parity. Use the cited original skill sections and references for applicable detailed procedures, examples and exceptions, subject to the authority and owner decisions in this policy. Examples, platform settings, external links and candidate extensions confer no execution or redistribution authority.
+Paths are relative to the workspace root. The private reconciliation register (retained outside this public package) records source locations, evidence gaps, approved wording and pending package parity. Use the cited original skill sections and references for applicable detailed procedures, examples and exceptions, subject to the authority and owner decisions in this policy. Examples, platform settings, external links and candidate extensions confer no execution or redistribution authority.
 
 | Key | Workspace-relative filename |
 | --- | --- |
