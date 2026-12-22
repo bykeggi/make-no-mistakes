@@ -13,6 +13,6 @@ Initial public release.
 - **CI**: `.github/workflows/validate.yml` — validates skill structure, frontmatter, icons, reference links, and cross-reference resolution on every push/PR.
 
 ### Notes
-- Pre-1.0: policies are canonical, but **installed-package parity** and **full multi-runtime validation** are in progress. First-pass runtime validation: 15/15 skills PASS on Codex CLI (read-only).
+- **Status (2026-12-21):** `core/POLICIES.md` is **owner-approved as canonical** (MNM-01–31, 28 refinements). Runtime-validation first pass: **15/15 skills PASS on Codex CLI** (read-only) and **1/15 confirmed on ChatGPT** (free, manual). Installed-package parity and full multi-runtime + write-path validation remain in progress → v0.2.0.
 - **Third-party companions are referenced, not bundled** (threeui, antialgorithm, scrolltide) — see `NOTICE`.
 - Repository design: name `make-no-mistakes`, flat `skills/mnm-*` + `core/`; domain-folder grouping and a separate `adapters/` tree are deferred to v1.0.
