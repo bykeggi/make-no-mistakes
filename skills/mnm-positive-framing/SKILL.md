@@ -49,8 +49,12 @@ Example: after a recruiter has received requested screening answers, ask about t
 - Never invent competing offers, achievements, deadlines, scarcity or leverage. Preserve material facts, commitments and disclosures.
 - Review the actual draft for relevance, purpose, natural wording, confidence, accuracy, proportionality and a meaningful next step. Revise only identified weaknesses; keep successful wording and avoid unnecessary process reports.
 
+## Intermittent evidence
+
+When summarizing reliability or recovery, retain material failed attempts and conflicting observations, distinguish first attempts from retries, and separate successful-request latency from overall completion time. A small later sample without recurrence does not establish closure. Preserve the limits of sparse measurements.
+
 ## Scope and traceability
 
 MNM requires this separate native skill for relevant engineering communication. Apply it to verified findings, uncertainty, stakeholder updates, reports and documentation. Preserve factual accuracy, technical precision, pending challenges, material risks and user actions. Do not treat a favorable report as proof of implementation, a passing check or human acceptance. Use mnm-lookateme for applicable PR headline rules and its private strategic communication mode where relevant. Deeper freelance/Upwork proposal, cover-letter and job-application drafting, and a fixed opening-word preview gate, are deferred as marketing/career scope per AGENTS.md until separately approved; the strategic-communication rules above already cover professional follow-ups.
 
-*Policy sources:* MNM-08, 09, 17, 27 and 30; MNM_Additional_Original_Skills_and_Policies.docx “Positive Framing” and “Strategic communication and professional positioning”; Development-QA delta (positive-framing comparison, core framing refinements); original Positive Framing entrypoint and approved 02B public/personal scope decision.
+*Policy sources:* MNM-08, 09, 17, 27, 30 and 31; MNM_Additional_Original_Skills_and_Policies.docx “Positive Framing” and “Strategic communication and professional positioning”; Development-QA delta (positive-framing comparison, core framing refinements); original Positive Framing entrypoint and approved 02B public/personal scope decision.

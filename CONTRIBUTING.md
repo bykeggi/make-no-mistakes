@@ -23,10 +23,15 @@ Every skill lives at `skills/mnm-<id>/` with:
 - **Honest status** — mark draft vs validated accurately; don't present implementation as verified.
 
 ## Validation
-CI runs `.github/workflows/validate.yml` on every push/PR — it checks skill structure, frontmatter, icons, reference-link integrity, and that all `mnm-<id>` cross-references resolve. Make it pass locally too:
-```bash
-python3 .github/scripts/validate.py   # if present, or replicate the CI steps
+
+GitHub Actions runs [the structural workflow](.github/workflows/validate.yml) on pushes to `main`, pull requests, and manual dispatch. Local execution uses the same validator as CI. From the repository root, use Python 3.12 to match the workflow and install the declared dependencies in your Python environment:
+
+```text
+python -m pip install -r .github/scripts/requirements.txt
+python .github/scripts/validate.py
 ```
+
+The validator in [validate.py](.github/scripts/validate.py) checks the shipped inventory, structured skill and plugin metadata, local references, and SVG icon assets. Check the reported paths if it exits nonzero. A successful structural check leaves canonical policy parity, runtime activation, behavioral compliance, installed-package equivalence and release artifact equivalence open for separate validation.
 
 ## Licensing
 By contributing you agree your contributions are licensed under the project's **Apache-2.0** license. Keep attribution notices intact.

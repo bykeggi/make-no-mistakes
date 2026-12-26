@@ -2,11 +2,7 @@
 
 A platform-agnostic framework of agent skills for precise, safe, and efficient AI-assisted software engineering.
 
-> **Status: v0.1.0 released** · `core/POLICIES.md` **owner-approved as canonical** (MNM-01–31, 28 refinements).
-> - **License: Apache-2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
-> - **Runtime validation:** 15/15 skills PASS on Codex CLI (read-only); 4/15 single-skill on ChatGPT (free, manual) + an 8/8 consolidated 8-skill integration test. Write-path + API/Atlas validation ongoing → v0.2.0.
-> - **Third-party:** referenced, not bundled; threeui/antialgorithm pinned; `NOTICE` finalized (third-party clearance resolved 2026-12-22).
-> Do not treat any implementation here as verified acceptance.
+> **Release record:** v0.1.0. The owner-approved canonical foundation contains MNM-01–31 and 28 refinements. The [compatibility evidence](#compatibility-evidence) describes the scope of the reported checks. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for Apache-2.0 terms and attribution.
 
 **Build precisely. Verify proportionately. Preserve what works. Learn continuously.**
 
@@ -51,42 +47,55 @@ README.md · LICENSE · NOTICE · CONTRIBUTING.md · CHANGELOG.md
 | `mnm-slop-not` * | Detect and prevent low-quality or misleading AI-assisted output |
 | `mnm-proof-of-build` * | Human-led freelance prototyping and delivery guidance |
 
-\* Newly folded from the Development-QA delta; runtime-validated on Codex (read-only); package parity and ownership confirmation pending.
+\* Folded from the Development-QA delta and shipped in v0.1.0. The project reported Codex read-only checks. Full canonical mapping, source and installed-package parity, and broader runtime validation remain pending. See NOTICE for specific catalog-ownership exceptions.
 
 ## Using MNM
 
-MNM is designed for AI coding/agent assistants. Each skill's `SKILL.md` is its entrypoint; `references/` hold detail loaded on demand. Platform adapters and optional external companions are conditional under MNM-29 and are not prerequisites. Runtime validation is underway: 15/15 on Codex (read-only), 4/15 single-skill on ChatGPT, plus an 8/8 consolidated integration test; write-path and additional-runtime coverage is ongoing.
+MNM is a collection of agent skill packages. Each package has a `SKILL.md` entrypoint. Supporting references are read when relevant, and `agents/openai.yaml` carries platform-specific metadata. Available packages can be installed by a supported mechanism and discovered by the runtime. Instruction loading and activation depend on the runtime and must be observed in the session. Read-only and write-enabled execution are separate scopes. Behavioral compliance requires evidence from actions and outcomes.
+
+## Compatibility evidence
+
+The results below are historical project reports. The checkout does not provide independently reproduced case-level evidence for them. The two ChatGPT counts cover different reported checks, with overlap unspecified.
+
+| Runtime | Documented evidence and scope | Pending or limited coverage |
+| --- | --- | --- |
+| Codex CLI | Reported 15/15 PASS in read-only skill checks. A separate plugin smoke report recorded installation and enablement at 0.1.0. | Installed-file equivalence, write-enabled cases and reproducible behavioral evidence remain pending. |
+| ChatGPT | Reported 4/15 PASS in individual skill checks (free, manual) and 8/8 in a separate consolidated integration check. | Full individual coverage, case overlap, activation evidence and write-enabled behavior remain unestablished. |
+| Claude | Plugin smoke report recorded discovery of 15 skills through `claude plugin details`. | Actual instruction loading, invocation and behavior remain unverified. |
+| OpenCode | Manual copy guidance is documented. | Installation, discovery, invocation and behavior are unverified in the release record. |
+| API-based execution | No executed cases recorded in the release documentation. | Delivery, context and permission behavior remain pending. |
+| Atlas | No executed cases recorded in the release documentation. | Loading, activation and behavior remain pending. |
+
+See [CHANGELOG.md](CHANGELOG.md) for the historical release record.
 
 ## Install
 
-MNM skills follow the open [Agent Skills](https://agentskills.io) standard (`SKILL.md` + `references/` + `agents/openai.yaml`), so they work unchanged across runtimes. Pick yours:
+**Reproducible v0.1.0 source.** The `v0.1.0` tag identifies commit `b0249393c7aadb2bc75734b8e4e1ab702b46a980`. For a repeatable manual install, select that exact revision in a clone and copy the intended complete skill folders into the runtime's supported skill directory. Record the commit and copied folders. This reproduces the tagged source selection. Later working-tree changes require a separately identified source revision or snapshot. An immutable marketplace install and a separate release archive are not established by the documented installation evidence.
 
-**Codex CLI** — install one skill by its GitHub directory URL (run inside Codex):
+**Codex CLI development install.** The directory URL below follows mutable `main`. Run it inside Codex:
+
 ```
 $skill-installer install https://github.com/bykeggi/make-no-mistakes/tree/main/skills/mnm-development-execution-enforcement
 ```
-Or place skill folders where Codex scans for skills — user scope `~/.agents/skills/`, project scope `<repo>/.agents/skills/` — then restart Codex. Invoke explicitly with `$mnm-<name>` (or `/skills`); implicit selection matches on the skill `name`, so mention the skill for guaranteed loading.
 
-**opencode** — copy the skill folders into `~/.config/opencode/skills/` (or your project's skills dir).
+The documented manual locations are `~/.agents/skills/` for user scope and `<repo>/.agents/skills/` for project scope. Restart Codex after copying. To request a skill explicitly, use its `$mnm-<name>` invocation or select it from `/skills`. Confirm the actual instructions were loaded for the task. A mention, directory listing or install status alone gives no activation evidence.
 
-**Any agent / manual** — clone and copy the skills you want:
-```
-git clone https://github.com/bykeggi/make-no-mistakes.git
-cp -r make-no-mistakes/skills/mnm-* <your-agent-skills-dir>/
-```
+**OpenCode manual copy.** The documented destination is `~/.config/opencode/skills/` or the configured project skill directory. For another runtime, use manual copy only if that runtime exposes a supported skill directory.
 
-**One-command plugin install** — plugin and marketplace manifests are now included (`.claude-plugin/`, `.codex-plugin/`, `.agents/plugins/`); the repo root is the plugin, so the canonical `skills/` install in place. Claude Code:
+**Plugin marketplaces.** The repository root contains the Claude and Codex plugin manifests and the marketplace entries. These documented repository-based mechanisms do not specify an exact revision. Claude Code:
+
 ```
 /plugin marketplace add bykeggi/make-no-mistakes
 /plugin install make-no-mistakes@make-no-mistakes
 ```
-Codex: add the repo as a skills marketplace in `~/.codex/config.toml` (`[marketplaces.mnm] source = "https://github.com/bykeggi/make-no-mistakes.git"`), then install `make-no-mistakes`. Both paths are validated end-to-end: Claude loads all 15 skills (`claude plugin details` → Skills (15)) and Codex resolves and installs the plugin (`codex plugin add` → installed, enabled 0.1.0).
+
+For Codex, the documented marketplace source is `[marketplaces.mnm] source = "https://github.com/bykeggi/make-no-mistakes.git"` in `~/.codex/config.toml`. Install `make-no-mistakes` from that marketplace. Treat repository-based installs without an exact source revision as development inputs.
 
 ## License
 
-Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). MNM-authored policies and skills are original MNM intellectual property. Third-party-derived material is **referenced, not bundled** (see [`NOTICE`](NOTICE)); it retains its own upstream licenses and attribution, governed by their respective terms. Applying Apache-2.0 to MNM-original content grants no redistribution rights over any third-party component whose license forbids it.
+MNM-authored material is licensed under the **Apache License, Version 2.0**. The public package excludes the separately licensed upstream components identified in [NOTICE](NOTICE). Upstream license and attribution terms continue to apply, and the recorded catalog-ownership exceptions remain open. See [LICENSE](LICENSE).
 
 ## Remaining work (post-v0.1.0)
 
-1. Confirm catalog ownership for skills that also appear in external catalogs (antialgorithm, crystal-clear, execution-compliance-evaluation). NOTICE third-party clearance was finalized 2026-12-22.
-2. Full package↔source parity and multi-runtime + write-path validation → v0.2.0.
+1. Confirm catalog ownership for the overlapping identities listed in NOTICE. The project records pins for ThreeUI and antialgorithm and an external-reference-only decision for Scrolltide.
+2. Complete original-source and installed-package parity, write-enabled and multi-runtime validation, and reproducible release evidence. The historical changelog records broader validation as work toward v0.2.0.

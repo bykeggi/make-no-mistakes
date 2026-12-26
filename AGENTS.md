@@ -6,6 +6,10 @@
 - Build precisely. Verify proportionately. Preserve what works. Learn continuously.
 - Priority order is Simplest, Safest, Fastest. Safety is a non-negotiable constraint.
 
+## Context and execution
+
+Use [Context Routing](core/CONTEXT-ROUTING.md) to apply MNM in the current runtime. Use one executor per task by default. Before substantive work, apply [Required Skills Preflight](skills/mnm-required-skills-preflight/SKILL.md) and load only applicable task context.
+
 ## Governance
 
 - The human owner retains final decision and acceptance authority.
@@ -23,7 +27,7 @@
 - Preserve proven requirements during reconciliation. Additive improvements must never silently replace or weaken existing policies.
 - Do not invent missing policy content. Preserve the source reconciliation register and complete canonical consolidation only with authorization.
 - MNM-29, External Skill Integration and Compatibility Enforcement, approves optional upstream extensions. Use external references by default. Installation requires explicit approval of a reviewed revision. Use attributed adaptations only when a meaningful compatibility or capability gap warrants one.
-- Keep MNM usable independently of optional extensions. Preserve native MNM ownership and upstream attribution. Use `sources/third-party/` as private staging for upstream licensing, provenance, and compatibility evidence. Unresolved upstream revisions, licensing evidence, and compatibility validation remain pending.
+- Keep MNM usable independently of optional extensions. Preserve native MNM ownership and upstream attribution. Use `sources/third-party/` as private staging for upstream licensing, provenance, and compatibility evidence. NOTICE records the current reference pins and exclusions, pending compatibility evidence, and unresolved catalog ownership.
 - MNM-30, Mandatory Post-Implementation Adversarial Challenge, is original MNM global development governance. Apply Break Me Not (MNM-26) after every implemented fix or feature, including branding and visual corrections, before final human acceptance. Keep the challenge proportionate and preserve fix-only implementation and explicit agent-testing authorization. If Break Me Not is unavailable, disclose it and keep the challenge pending. Use confirmed findings to propose narrowly scoped recurrence prevention for human approval.
 
 ## Ownership and Attribution

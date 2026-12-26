@@ -47,6 +47,8 @@ Use the project's approved integration workflow. Where `main` is the accepted ba
 8. **Verify honestly.** Use focused checks for changed behavior within explicit testing authorization; otherwise leave manual acceptance to the user. Distinguish code inspection, unit-test PASS, integration-test PASS, and actual runtime PASS. Do not infer the latter from the former.
 9. **Respect approval gates.** Do not commit, push, merge, deploy, mutate production, change credentials, run migrations, or take irreversible actions without applicable authorization.
 
+A verified worktree establishes target identity. Use existing approved runtime path and operation restrictions where supported to protect the selected worktree, Git metadata and excluded paths. A working directory alone permits no Git mutation. Preserve read-only inspection when authorized. If the required Git or worktree isolation is unavailable, report the exact gap and stop the affected consequential operation.
+
 ## Coding-agent prompt contract
 
 For each task, include:
@@ -66,18 +68,6 @@ Shared files or architecture do **not** authorize combining worktrees. If separa
 ## Production-baseline and release isolation
 
 Use the [release procedure and runtime policies](references/runtime-and-release.md) for current deployed evidence, ancestry, worktree and artifact isolation, authorized activation, product-specific checks and rollback. Recover the existing project-specific release workflow and stop at any material baseline or compatibility blocker. Integration evidence does not establish deployment approval.
-
-When separate worktrees exist to protect a deployed application, **do not assume an integration/verification branch is a deployable release source**. Recover the project's historically approved release procedure before recommending a build or deployment. Preserve these safeguards unless the user explicitly approves a change:
-
-1. **Verify the live baseline first.** Establish the actual deployed commit, artifact/build identifier, active release location, and rollback target from current read-only production evidence. Label older records as record-based, not current proof.
-2. **Check ancestry and feature preservation.** Before selecting a release source, compare it against the verified production baseline. If the candidate omits existing production commits, files, or behavior, **stop**; do not package or deploy it merely because integration tests passed.
-3. **Keep integration separate from release.** A shared integration checkpoint proves compatibility, not deployability. When the established project procedure uses dedicated release-candidate worktrees, prepare an explicitly authorized candidate from the exact production baseline and apply only the approved, committed feature diffs. Do not silently merge full branches or import unrelated histories.
-4. **Protect source worktrees.** Build from an isolated copy of the selected immutable commit. Keep temporary build settings and generated artifacts outside tracked source. Never use an artifact build as permission to fix or refactor application code.
-5. **Deploy only via verified gates.** Follow the project's existing artifact integrity, environment/configuration, staging, activation, health-check, and rollback procedures. Prefer a new release location over overwriting the active release. Require explicit authorization for production changes.
-6. **Verify affected products independently.** If multiple apps, hostnames, or services share deployment infrastructure, verify each retains its intended interface and functionality. An isolated worktree alone does not guarantee production isolation.
-7. **Do not universalize one project's mechanics.** Release directories, hostnames, service names, scripts, build flags, and exact branching conventions belong in project documentation. The universal rule is to **recover and enforce the proven project-specific workflow**, not invent a new mandatory integration branch.
-
-If historical evidence is incomplete, ask for a narrow read-only history/deployment investigation before proposing a release. Clearly distinguish local commit, integration PASS, artifact BUILD GO, staging readiness, and production DEPLOYMENT GO.
 
 ## Reporting
 

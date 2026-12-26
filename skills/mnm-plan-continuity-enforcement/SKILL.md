@@ -56,6 +56,6 @@ Established: Landing Developer Tools customizes guest landing UI while preservin
 
 ## Related decisions
 
-For acceptance checkpoints, evidence reuse and learning, use [continuity and checkpoints](references/checkpoints.md). Keep MNM-01’s parallel prompt/checkpoint cadence in personal configuration only. Apply the approved MNM-19 local activation exception only when explicitly authorized and necessary. Preserve the MNM-30 challenge before final human acceptance, including pending status when mnm-break-me-not is unavailable. The coordinator can prepare an authorized next task once the checkpoint is accepted; execution requires its own assigned boundary.
+For context-integrity recovery, acceptance checkpoints, evidence reuse and learning, use [continuity and checkpoints](references/checkpoints.md). Keep MNM-01’s parallel prompt/checkpoint cadence in personal configuration only. Apply the approved MNM-19 local activation exception only when explicitly authorized and necessary. Preserve the MNM-30 challenge before final human acceptance, including pending status when mnm-break-me-not is unavailable. The coordinator can prepare an authorized next task once the checkpoint is accepted; execution requires its own assigned boundary.
 
 *Policy sources:* MNM-01, 02, 04, 08, 09, 12, 14, 17–20 and 30; MNM_Additional_Complete_Policies.docx §3; original Plan Continuity Enforcement entrypoint; MNM_Roadmap_Update_15-20_and_Full_Policies.docx, MNM-17–20; MNM-30 §§4 and 8.

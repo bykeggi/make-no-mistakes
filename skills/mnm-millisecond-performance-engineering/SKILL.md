@@ -9,7 +9,7 @@ Original Make No Mistakes (MNM) skill. Legacy identifier: `millisecond-performan
 
 Use existing evidence to identify the largest confirmed critical-path bottleneck. Establish the affected route or action, cold/warm state, usable and confirmed endpoints, conditions and representative budget. Keep visible feedback, usable content, fresh data and actual completion distinct.
 
-- Read the [performance procedure](references/performance-procedure.md) for latency budgets, evidence gates, intermediate render, safe responsiveness and correctness. Use [measurement](references/measurement.md) only for authorized comparisons and [stack guidance](references/stack-playbook.md) only for implicated layers.
+- Read the [performance procedure](references/performance-procedure.md) for latency budgets, evidence gates, intermediate render, safe responsiveness and correctness. Use [measurement](references/measurement.md) for authorized comparisons and MNM-31 attempt evidence and [stack guidance](references/stack-playbook.md) only for implicated layers.
 - Preserve authorization, tenant isolation, freshness, accurate financial state, accessibility, approved design and healthy previews. No measurement, profiling, reset, rebuild, architectural change or deployment by assumption.
 - In a full DEV1 record confirmed bottlenecks with evidence in DONE, observed timing comparisons in CHECK and outstanding misses in LEFT. Preserve the compact fix-only contract and omit CAUSE.
 - Every implemented correction requires a proportionate MNM-30 challenge. Agent testing requires explicit approval and final acceptance remains human. If mnm-break-me-not is unavailable, record pending.

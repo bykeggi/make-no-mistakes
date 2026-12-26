@@ -1,0 +1,17 @@
+{
+  "RSF": "mnm-required-skills-preflight",
+  "ERE": "mnm-explicit-request-enforcement",
+  "PCE": "mnm-plan-continuity-enforcement",
+  "LE": "mnm-lean-execution",
+  "ECE": "mnm-execution-compliance-evaluation",
+  "DEE": "mnm-development-execution-enforcement",
+  "DWD": "mnm-development-worktree-discipline",
+  "MPE": "mnm-millisecond-performance-engineering",
+  "POB": "mnm-proof-of-build",
+  "QAC": "mnm-qa-compass",
+  "BMN": "mnm-break-me-not",
+  "SN": "mnm-slop-not",
+  "LAM": "mnm-lookateme",
+  "CC": "mnm-crystal-clear",
+  "PF": "mnm-positive-framing"
+}

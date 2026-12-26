@@ -30,7 +30,7 @@
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/bykeggi/make-no-mistakes",
     "defaultPrompt": [
-      "Run required-skills-preflight before you touch this codebase",
+      "In this MNM checkout, follow core/CONTEXT-ROUTING.md and apply $mnm-required-skills-preflight before substantive work.",
       "Give me a fix-only DEV1 handoff for the confirmed crash",
       "Apply Break Me Not before I accept this change"
     ]

@@ -23,6 +23,10 @@ Use PASS only when the actual output or observed evidence supports the criterion
 
 Separate three questions: (1) Does the deliverable comply with its instructions? (2) Are prerequisites established for execution? (3) Has execution or acceptance actually been verified? A compliant conditional prompt can still face an unresolved environment dependency. Never label execution ready or successful solely because the prompt is compliant.
 
+Evaluate scope compliance, technical restriction, evidence provenance and human acceptance separately. Attribute reported execution to its source. Reserve independent verification for separately inspected evidence. An implementation, structural check or successful retry cannot establish untested behavior or erase an original failure. Local acceptance supplies no release authority. Preserve required independent QA and final human acceptance.
+
+Evidence for runtime enforcement must identify the effective control, acting runtime and affected operation. A skill declaration, instruction or self-report is insufficient.
+
 ## Delivery and scope
 - For creation or revision, evaluate privately and fix preventable defects before delivery. If a material deficiency cannot be corrected within authority, disclose it and withhold any unsupported readiness claim.
 - For evaluation-only requests, provide a concise verdict, criterion/result/evidence table when useful, material findings and minimum corrections. Do not rewrite or execute unless requested.

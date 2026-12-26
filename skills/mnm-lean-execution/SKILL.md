@@ -11,10 +11,12 @@ Original Make No Mistakes (MNM) skill. Legacy identifier: `lean-execution`.
 
 Optimize in this order: **Simplest → Safest → Fastest**. Safety is a hard constraint, not something to trade away for speed. Among safe solutions, choose the smallest change and shortest path to a verified result.
 
+Apply this decision filter in every current and future MNM workflow and agent before additional reads, delegation, reviews or operations. Decide within the current executor using existing evidence, the smallest safe path and an observable finish condition. Never add an agent call solely to enforce Lean Execution. Mandatory reads, independent QA and authorization gates still apply.
+
 ## Operating rules
 
 1. **Define the finish line.** State the concrete outcome and the minimum observable evidence of success. Do not create phases without a clear need.
-2. **Reuse known evidence.** Read prior findings and passing checks. Do not repeat an audit unless code changed in a relevant way, evidence is stale, or a specific unresolved risk warrants it.
+2. **Reuse known evidence.** Read prior findings and passing checks. Do not repeat an audit unless code changed in a relevant way, evidence is stale, or a specific unresolved risk warrants it. When a diagnostic stage is blocked, preserve completed evidence and exact pointers, report unmeasured values as such, and resume only unfinished authorized work. Keep failed attempts alongside later successes and label retries. A small later sample without recurrence does not close an intermittent finding.
 3. **Act on confirmed blockers.** Prefer a focused fix over another diagnostic pass when cause and remedy are already known. Do not fix speculative problems.
 4. **Make surgical changes.** Preserve existing architecture, features, permissions, safeguards, and unrelated work. Avoid new frameworks, broad refactors, and duplicate controls.
 5. **Verify proportionately.** When agent testing is explicitly authorized, run the smallest relevant check first; broaden only when change impact or risk warrants it. Distinguish observed PASS from untested assumptions.
@@ -34,7 +36,7 @@ If a step fails the first question, omit it. If evidence already answers it, reu
 
 ## Agent prompt pattern
 
-Write one copy-ready task containing: objective; confirmed blockers; exact allowed changes; preservation constraints; minimum checks only when explicitly authorized; forbidden actions; expected deliverable. Specify the model/reasoning only if requested or already established. Do not invent a chain of new phases.
+Write one copy-ready task containing: objective; confirmed blockers; exact allowed changes; preservation constraints; minimum checks only when explicitly authorized; forbidden actions; expected deliverable. Keep model and reasoning recommendations outside the copy-ready task and preserve explicit user selections. Default new controllable sessions without a selection to the lowest reasoning setting. Improve task precision and narrow scope first. When complexity or consequential risk warrants a stronger setting, explain why and obtain explicit approval. Disclose platform-controlled settings without claiming control. Do not invent a chain of new phases.
 
 ## Response pattern
 
